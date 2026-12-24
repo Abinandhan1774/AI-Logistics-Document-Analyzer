@@ -1,0 +1,9 @@
+NITCO LOGISTICS PVT LTD
+DELIVERY MANIFEST
+
+Vehicle Number: TN01AB1234
+Driver Details: Ravi Kumar
+Destination: Chennai
+Material Details: Industrial Chemicals
+Quantity: 500 Bags
+Document Reference Numbers: GR-2026-001

@@ -1,0 +1,15 @@
+@"
+NITCO LOGISTICS PVT LTD
+PURCHASE INVOICE
+
+Invoice Number: INV-2026-001
+Invoice Date: 24-12-2026
+
+Supplier Name: ABC Chemicals Pvt Ltd
+Material Name: Industrial Chemicals
+Quantity: 500 Bags
+Unit Price: 1200
+Total Amount: 600000
+
+Payment Status: Pending
+"@ | Set-Content "data\sample_invoice.txt"
